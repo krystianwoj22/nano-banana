@@ -1,0 +1,6 @@
+{
+  "name": "Nano Banana Image Generator",
+  "description": "A dark-themed image generator using Gemini Nano Banana (Imagen) models with prompt enhancement and a shared gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
